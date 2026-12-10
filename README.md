@@ -32,6 +32,4 @@ I worked with Generative AI to develop a clear structure for my GitHub portfolio
 
 ## Link to the Project Notebooks<br>
 
-[Link to Project on Google](PASTE_YOUR_PUBLIC_GOOGLE_DRIVE_LINK_HERE)<br>
-Sri_Ganesh_Neerukonda_AI_For_Business_Portfolio
-Applied AI for Business Learning Portfolio – Machine Learning Algorithms, Predictive Analytics, Data Visualization, and Practical Business Applications.
+https://drive.google.com/drive/folders/1k8zYu72wxuX_LzLdRNsRS0hOf1rJBVwW?usp=sharing
